@@ -3,7 +3,7 @@ import githubIcon from "../assets/github-svgrepo-com.svg";
 import linkedinIcon from "../assets/linkedin-02-stroke-rounded.svg";
 import whatsappIcon from "../assets/whatsapp.svg";
 import instagramIcon from "../assets/instagram-stroke-rounded.svg";
-import fiverrIcon from "../assets/fiverr-svgrepo-com.svg";
+import upworkIcon from "../assets/upwork.svg";
 
 export const iconsInfo = [
   {
@@ -37,9 +37,9 @@ export const iconsInfo = [
     icon: instagramIcon,
   },
   {
-    label: "Fiverr",
-    value: "rajaomar5",
-    href: "",
-    icon: fiverrIcon,
+    label: "Upwork",
+    value: "rajaomar",
+    href: "https://www.upwork.com/freelancers/~0166a1e42645190bf2",
+    icon: upworkIcon,
   },
 ];
