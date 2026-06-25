@@ -36,6 +36,8 @@ import evalvision4 from "../assets/evalvision4.png";
 import evalvision5 from "../assets/evalvision5.png";
 import evalvision6 from "../assets/evalvision6.png";
 import evalvision7 from "../assets/evalvision7.png";
+import evalvision8 from "../assets/evalvision8.png";
+import evalvision9 from "../assets/evalvision9.png";
 import maalmanager1 from "../assets/maalmanager1.png";
 import maalmanager2 from "../assets/maalmanager2.png";
 import maalmanager3 from "../assets/maalmanager3.png";
@@ -65,10 +67,10 @@ export const myprojects = [
       reactIcon,
       nodeIcon,
       expressIcon,
+      typescriptIcon,
       mongodbIcon,
       fastapiIcon,
-      googleGeminiIcon,
-      tailwindIcon,
+      googleGeminiIcon
     ],
     images: [
       evalvision1,
@@ -78,9 +80,11 @@ export const myprojects = [
       evalvision5,
       evalvision6,
       evalvision7,
+      evalvision8,
+      evalvision9
     ],
     githublink: "https://github.com/rajaomar99/EvalVisionAI",
-    sitelink: "https://eval-vision-client.vercel.app",
+    sitelink: "https://evalvisionai.vercel.app",
   },
   {
     index: 1,
