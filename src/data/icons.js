@@ -8,8 +8,8 @@ import upworkIcon from "../assets/upwork.svg";
 export const iconsInfo = [
   {
     label: "Email",
-    value: "rajamuhammadomar5@gmail.com",
-    href: "mailto:rajamuhammadomar5@gmail.com",
+    value: "raja@rajaomar.me",
+    href: "mailto:raja@rajaomar.me",
     icon: mailIcon,
   },
   {
