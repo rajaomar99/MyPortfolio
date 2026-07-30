@@ -61,14 +61,15 @@
 }
 
 .hero-headline .line-normal {
-  font-size: clamp(3rem, 5.5vw, 5.2rem);
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: clamp(1.7rem, 2.6vw, 2.3rem);
+  font-weight: 600;
+  color: var(--text-secondary);
   display: block;
+  margin-bottom: 0.3rem;
 }
 
 .hero-headline .line-accent {
-  font-size: clamp(3rem, 5.5vw, 5.2rem);
+  font-size: clamp(2.6rem, 3.8vw, 4rem);
   font-weight: 700;
   background: linear-gradient(135deg, var(--accent) 0%, #ff6b8a 100%);
   -webkit-background-clip: text;
@@ -78,7 +79,7 @@
 }
 
 .hero-sub {
-  font-size: 1rem;
+  font-size: var(--fs-body);
   color: var(--text-secondary);
   line-height: 1.7;
   max-width: 480px;
@@ -132,7 +133,7 @@
 
 .works .btn-primary {
   font-family: "Space Grotesk", "Outfit", sans-serif;
-  font-size: 0.95rem;
+  font-size: var(--fs-md);
   font-weight: 600;
   padding: 13px 28px;
   border-radius: 50px;

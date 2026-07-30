@@ -71,7 +71,7 @@
   align-items: center;
   gap: 8px;
   font-family: "Space Grotesk", "Outfit", sans-serif;
-  font-size: 0.9rem;
+  font-size: var(--fs-md);
   font-weight: 600;
   padding: 10px 20px;
   border-radius: 50px;
@@ -175,7 +175,7 @@
 }
 
 .desc-label {
-  font-size: 0.75rem;
+  font-size: var(--fs-micro);
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -184,7 +184,7 @@
 }
 
 .desc {
-  font-size: 1rem;
+  font-size: var(--fs-body);
   color: var(--text-secondary);
   line-height: 1.9;
 }

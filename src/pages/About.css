@@ -12,7 +12,7 @@
 
 .section-tag {
     display: inline-block;
-    font-size: 0.8rem;
+    font-size: var(--fs-micro);
     font-weight: 600;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -53,7 +53,7 @@
 }
 
 .about-text-col p {
-    font-size: 1rem;
+    font-size: var(--fs-body);
     color: var(--text-secondary);
     line-height: 1.8;
 }
@@ -66,7 +66,7 @@
 }
 
 .chip {
-    font-size: 0.8rem;
+    font-size: var(--fs-sm);
     font-weight: 500;
     color: var(--text-secondary);
     background: rgba(255, 255, 255, 0.04);
@@ -94,12 +94,26 @@
 }
 
 .skills-card-title {
-    font-size: 1rem;
+    font-size: var(--fs-card-title);
     font-weight: 700;
     color: var(--text-primary);
     letter-spacing: 0.03em;
     padding-bottom: 0.8rem;
     border-bottom: 1px solid var(--border);
+}
+
+.skills-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.skills-group-label {
+    font-size: var(--fs-micro);
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
 }
 
 .core-skills-grid {
@@ -136,7 +150,7 @@
 }
 
 .core-skill-name {
-    font-size: 0.9rem;
+    font-size: var(--fs-md);
     font-weight: 500;
     color: var(--text-primary);
 }

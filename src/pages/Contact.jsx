@@ -42,8 +42,11 @@ const Contact = () => {
         <div className="contact-cta-col">
           <div className="cta-card">
             <div className="cta-card-icon">🚀</div>
-            <h2>Ready to start a project?</h2>
-            <p>Drop me a message through the form and I'll get back soon.</p>
+            <h2>Ready to build something?</h2>
+            <p>
+              Full-stack, an AI layer on top of what you already have, or both.
+              Send me the details and I'll get back to you.
+            </p>
             <Link to="/ContactForm" style={{ textDecoration: "none" }}>
               <button className="cta-btn">
                 Send a Message

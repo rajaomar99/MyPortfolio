@@ -62,7 +62,7 @@ const ProjectDetails = () => {
 
       <div className="content-grid">
         <div className="images-box">
-          {proj.images && (
+          {proj.images?.length > 0 && (
             <Swiper
               modules={[Pagination]}
               pagination={{ clickable: true }}

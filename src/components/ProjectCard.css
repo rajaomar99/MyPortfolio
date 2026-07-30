@@ -44,7 +44,7 @@
 }
 
 .card-number {
-    font-size: 0.75rem;
+    font-size: var(--fs-micro);
     font-weight: 700;
     letter-spacing: 0.1em;
     color: var(--accent);
@@ -68,7 +68,7 @@
 }
 
 .card-title {
-    font-size: 1.25rem;
+    font-size: var(--fs-card-title);
     font-weight: 700;
     color: var(--text-primary);
     margin-bottom: 0.6rem;
@@ -76,7 +76,7 @@
 }
 
 .card-snippet {
-    font-size: 0.875rem;
+    font-size: var(--fs-sm);
     color: var(--text-secondary);
     line-height: 1.65;
 }
@@ -111,7 +111,7 @@
 }
 
 .card-cta {
-    font-size: 0.8rem;
+    font-size: var(--fs-micro);
     font-weight: 600;
     color: var(--accent);
     letter-spacing: 0.04em;

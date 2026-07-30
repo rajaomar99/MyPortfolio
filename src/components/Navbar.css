@@ -50,7 +50,7 @@ nav::before {
 .box {
   padding: 8px 14px;
   font-family: "Space Grotesk", "Outfit", sans-serif;
-  font-size: 0.95rem;
+  font-size: var(--fs-md);
   font-weight: 500;
   color: var(--text-secondary);
   cursor: pointer;
@@ -75,7 +75,7 @@ nav::before {
 
 .box:hover {
   color: var(--text-primary);
-  font-size: 0.95rem;
+  font-size: var(--fs-md);
   text-decoration: none;
 }
 
@@ -89,7 +89,7 @@ nav::before {
 
 .navbar .lets-talk-but button {
   font-family: "Space Grotesk", "Outfit", sans-serif;
-  font-size: 0.9rem;
+  font-size: var(--fs-md);
   font-weight: 600;
   padding: 10px 22px;
   border-radius: 50px;
@@ -104,7 +104,7 @@ nav::before {
 .navbar .lets-talk-but button:hover {
   background: transparent;
   color: var(--accent);
-  font-size: 0.9rem;
+  font-size: var(--fs-md);
   transform: translateY(-1px);
 }
 
@@ -177,7 +177,7 @@ nav::before {
 
   .nav-links .box {
     color: var(--text-primary);
-    font-size: 1.5rem;
+    font-size: 22px;
     padding: 12px 28px;
   }
 
@@ -186,13 +186,13 @@ nav::before {
   }
 
   .navbar .lets-talk-but button {
-    font-size: 1.2rem;
+    font-size: 18px;
     padding: 14px 36px;
     margin-top: 8px;
   }
 
   .navbar .lets-talk-but button:hover {
-    font-size: 1.2rem;
+    font-size: 18px;
   }
 
   html {

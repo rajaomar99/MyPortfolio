@@ -19,6 +19,18 @@
     --radius: 16px;
     --radius-sm: 8px;
     --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* Type scale for body copy. Deliberately px-based, not rem: the mobile
+       breakpoints shrink the root font-size (down to 9px) to compact the
+       layout, which would otherwise drag all body text down with it. The vw
+       term lets it grow a little on wide screens. */
+    --fs-body: clamp(15px, 1.15vw, 18px);
+    --fs-md: clamp(14px, 1.05vw, 16px);
+    --fs-sm: clamp(13px, 1vw, 15px);
+    --fs-micro: clamp(11px, 0.85vw, 13px);
+    --fs-input: clamp(16px, 1.05vw, 17px);
+    --fs-card-title: clamp(17px, 1.35vw, 21px);
+    --fs-subhead: clamp(19px, 1.5vw, 23px);
 }
 
 *, *::before, *::after {

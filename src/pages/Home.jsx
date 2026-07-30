@@ -10,13 +10,13 @@ const Home = () => {
       <div className="texts">
         <div className="hero-headline">
           <span className="line-normal">Hi, I'm Omar</span>
-          <span className="line-accent">Full Stack Dev.</span>
+          <span className="line-accent">Full-Stack AI Engineer.</span>
         </div>
 
         <p className="hero-sub">
-          Full-Stack Developer building high-performance web applications.
-          Focused on clean architecture, seamless UX, and integrating
-          intelligent features into production software.
+          Full-Stack AI Engineer building production web apps end to end:
+          interface, APIs, data and auth. Plus the AI that goes inside them,
+          from document assistants and chatbots to workflow automation.
         </p>
 
         <div className="buttons">

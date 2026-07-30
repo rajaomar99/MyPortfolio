@@ -2,8 +2,6 @@ import mailIcon from "../assets/mail.svg";
 import githubIcon from "../assets/github-svgrepo-com.svg";
 import linkedinIcon from "../assets/linkedin-02-stroke-rounded.svg";
 import whatsappIcon from "../assets/whatsapp.svg";
-import instagramIcon from "../assets/instagram-stroke-rounded.svg";
-import upworkIcon from "../assets/upwork.svg";
 
 export const iconsInfo = [
   {
@@ -29,17 +27,5 @@ export const iconsInfo = [
     value: "+92 310 4134562",
     href: "https://wa.me/923104134562",
     icon: whatsappIcon,
-  },
-  {
-    label: "Instagram",
-    value: "_rajaomar",
-    href: "https://instagram.com/_rajaomar",
-    icon: instagramIcon,
-  },
-  {
-    label: "Upwork",
-    value: "rajaomar",
-    href: "https://www.upwork.com/freelancers/~0166a1e42645190bf2",
-    icon: upworkIcon,
-  },
+  }
 ];

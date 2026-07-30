@@ -65,7 +65,7 @@ const ContactForm = () => {
             <textarea
               id="message"
               name="message"
-              placeholder="Tell me about your project..."
+              placeholder="Tell me what you're building..."
               required
             ></textarea>
           </div>

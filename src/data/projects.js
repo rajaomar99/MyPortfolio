@@ -11,6 +11,12 @@ import socketioIcon from "../assets/socketioIcon.svg";
 import prismaIcon from "../assets/prismaIcon.svg";
 import fastapiIcon from "../assets/FastAPI.svg";
 import googleGeminiIcon from "../assets/gemini-color.svg";
+import pythonIcon from "../assets/pythonIcon.svg";
+import openaiIcon from "../assets/openaiIcon.svg";
+import langchainIcon from "../assets/langchainIcon.svg";
+import qdrantIcon from "../assets/qdrantIcon.svg";
+import sourced1 from "../assets/sourced1.png";
+import sourced2 from "../assets/sourced2.png";
 import cineverse1 from "../assets/cineverse1.jpg";
 import cineverse2 from "../assets/cineverse2.jpg";
 import cineverse3 from "../assets/cineverse3.jpg";
@@ -88,6 +94,40 @@ export const myprojects = [
   },
   {
     index: 1,
+    title: "Sourced",
+    description: `Sourced is a private document assistant designed to let a company ask questions of its own files and get back answers it can actually verify. Built on a Python/FastAPI service handling retrieval and generation, with Qdrant for vector search and LangChain orchestrating the pipeline, the platform emphasizes accuracy, traceability, and safe handling of confidential material, making it possible to find a single clause, policy line, or commitment in seconds instead of an afternoon. It was originally built for a pharmaceutical manufacturer's contract library, where a confidently wrong answer is a regulatory problem rather than an inconvenience.
+
+        Grounded Answers: Every response is generated only from the retrieved source text, with the exact document and line it came from attached, so any answer can be checked in one click rather than taken on trust.
+
+        Honest Refusals: When the retrieved context doesn't contain the answer, the assistant says so instead of producing a confident guess, which is the failure mode that makes most generative tools unusable for professional work.
+
+        Ingestion Pipeline: PDFs, Word files, and scanned pages are parsed, cleaned, chunked, and embedded through a pipeline that preserves each chunk's position in its original document, which is what makes precise citation possible.
+
+        Semantic Search: Questions are answered by meaning rather than keyword match, and across the entire corpus at once, surfacing every place a topic appears including documents the user didn't know existed.
+
+        Conversational Follow-ups: Context carries across turns, so a broad question can be narrowed over several messages without restating it, with fresh citations attached to every answer.
+
+        Audit Trail: Every question, answer, and source returned is logged, giving a complete record of how the system has been used and what it reported.
+
+        Private Deployment: The service runs inside the client's own environment. Documents are never handed to a third-party store and are never used to train a model.
+
+        Responsive UI: Fully optimized for mobile, tablet, and desktop, so the assistant is as usable from a phone mid-meeting as it is from a desk.`,
+    techstack: [
+      pythonIcon,
+      fastapiIcon,
+      openaiIcon,
+      langchainIcon,
+      qdrantIcon,
+    ],
+    images: [
+      sourced1,
+      sourced2
+    ],
+    githublink: "https://github.com/rajaomar99/Sourced",
+    sitelink: "",
+  },
+  {
+    index: 2,
     title: "HubSpace By TT",
     description: `HubSpace by TT is a modern coworking space management web application designed to offer professionals a streamlined and interactive workspace-booking experience. Built with a clean, responsive UI and a robust backend architecture, the platform emphasizes convenience, flexibility, and user engagement—making it easy for individuals and teams to access coworking services anytime.
 
@@ -112,7 +152,7 @@ export const myprojects = [
     sitelink: "https://www.hubspacebytt.com",
   },
   {
-    index: 2,
+    index: 3,
     title: "Maal Manager",
     description: `Maal Manager is a modern Restock planning & reorder alerts tool designed to help Pakistani kiryana store owners replace paper notebooks with a fast, mobile-first digital system. Built as a take-home assignment for a YC-backed Pakistani startup, the platform focuses on simplicity, real-time visibility, and a UX tailored specifically for local store owners — making it easy to track stock, catch shortages early, and stay on top of daily operations.
 
@@ -149,7 +189,7 @@ export const myprojects = [
     sitelink: "https://maal-manager.vercel.app",
   },
   {
-    index: 3,
+    index: 4,
     title: "Circle",
     description: `Circle is a full-stack social media web application designed to provide users with a seamless and engaging community experience. Built using Next.js 14 with React on the frontend, Prisma ORM and PostgreSQL for robust database management, and Clerk for authentication, the platform is optimized for performance, real-time interactivity, and scalability.
         
@@ -181,7 +221,7 @@ export const myprojects = [
     sitelink: "",
   },
   {
-    index: 4,
+    index: 5,
     title: "CineVerse",
     description: `CineVerse is a full-stack theater management web application designed to provide users with a seamless and interactive movie-booking experience. Built using React on the frontend, Node.js and Express on the backend, and SQL Server for robust database management, the platform is optimized for performance, usability, and scalability.
 
@@ -204,7 +244,7 @@ export const myprojects = [
     sitelink: "",
   },
   {
-    index: 5,
+    index: 6,
     title: "Konvo",
     description: `Konvo is a full-stack real-time chat web application designed to provide users with a seamless and interactive messaging experience. Built using React on the frontend, Node.js and Express on the backend, and MongoDB for robust database management, the platform is optimized for performance, usability, and scalability.
 
